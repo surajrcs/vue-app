@@ -2,7 +2,7 @@
     <div>
         <h1>Message Length Component</h1>
         <p>Type your message below:</p>
-        <input v-model="message" placeholder="Enter your message" />
+        <input v-model="message" placeholder="Enter your messages" />
         <p v-if="showMessageLength">Message Length: {{ messageLength }}</p>
     </div>
 </template>
